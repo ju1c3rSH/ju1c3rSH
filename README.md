@@ -24,7 +24,7 @@
 
 ---
 
-## What I Can Do
+## Tech Stack
 
 <div align="center">
 
