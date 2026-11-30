@@ -10,9 +10,11 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=ju1c3rSH.ju1c3rSH" alt="visitor count" />
 </p>
 
-<h3 align="center">💻A Full Stack Developer from Guangdong, China</h3>
+<h3 align="center">🇨🇳💻A Full Stack Developer from Guangdong, China🇨🇳</h3>
 
-<h3 align="center">🌻Be with me together during summer.🌻</h3>
+<h3 align="center">🌻I live what I think,
+I think what I feel,
+I feel what I live.🌻</h3>
 
 <div align="center">
 
